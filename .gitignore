@@ -1,0 +1,15 @@
+# Terraform
+.terraform/
+*.tfstate*
+.terraform.lock.hcl
+
+# VirtualBox et Vagrant (Le plus important !)
+*.box
+*.vdi
+*.vbox
+*.vbox-prev
+VirtualBox VMs/
+.vagrant/
+
+# Secrets
+vagrant_key
